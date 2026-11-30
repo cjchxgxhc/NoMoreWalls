@@ -2,12 +2,22 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇫🇷FR_1|1.7MB/s
+  down: '55'
+  name: 🇫🇷FR_1|3.4MB/s
+  password: dongtaiwang.com
   port: 24667
-  protocol: udp
   server: 62.210.124.132
+  servername: bing.com
   skip-cert-verify: true
   sni: bing.com
+  tls: true
   type: hysteria
-  up: 11 Mbps
+  up: '11'
+- name: 🇫🇷FR_3|1.8MB/s
+  password: 'null'
+  port: 8081
+  server: 31.32.19.111
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
