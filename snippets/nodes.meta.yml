@@ -377,7 +377,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_7|3.7MB/s
+  name: '🇮🇹 026  | ⬇️ 1MB/s #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
@@ -429,7 +429,7 @@ proxies:
     x-padding-obfs-mode: true
     x-padding-placement: query
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_4|3.0MB/s
+  name: '🇮🇹 028  | ⬇️ 73KB/s #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
@@ -443,7 +443,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_6|2.4MB/s
+  name: '🇮🇹 030  | ⬇️ 333KB/s #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
@@ -530,7 +530,7 @@ proxies:
   type: wireguard
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_3|2.7MB/s
+  name: '🇮🇹 036  | ⬇️ 3MB/s #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
@@ -658,13 +658,13 @@ proxies:
   type: wireguard
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_5|3.7MB/s
+  name: '🇮🇹 045  | ⬇️ 1KB/s #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   skip-cert-verify: false
   type: ss
-  udp: true
+  udp: false
 - ip: 172.16.0.2/32
   ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827/128
   keepalive: '25'
@@ -784,13 +784,13 @@ proxies:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
     path: /
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_2|2.2MB/s
+  name: '🇮🇹 054  | ⬇️ 3MB/s #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   skip-cert-verify: false
   type: ss
-  udp: true
+  udp: false
 - client-fingerprint: firefox
   encryption: none
   name: '🇫🇮 055  | ⬇️ 2MB/s #1'
@@ -909,15 +909,14 @@ proxies:
   server: 8.6.112.188
   type: wireguard
   udp: true
-- name: 🇺🇸US_13|2.4MB/s
+- name: '🇺🇸 065  | ⬇️ 7KB/s #1'
   password: test123
   port: 1080
   server: 104.168.249.36
-  skip-cert-verify: true
   type: socks5
   username: test123
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|3.8MB/s
+  name: 🇮🇹IT_1|1.7MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
@@ -1261,44 +1260,55 @@ proxies:
   wnoisecount: '5'
   wnoisedelay: '5'
   wpayloadsize: 40-90
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /3x
-  name: 🇺🇸US_1|3.9MB/s
-  network: http
-  port: 52080
-  server: 107.172.18.132
+- auth: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  name: 🇩🇪DE_1|1.8MB/s
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  port: 443
+  server: 13.143.133.204
   skip-cert-verify: true
+  sni: node.unlocknet.store
+  type: hysteria2
+- alterId: '1'
+  cipher: auto
+  name: 🇯🇵JP_1|4.9MB/s
+  network: tcp
+  port: 46482
+  server: vt50k-g01.jp05-6786-vm0.entry.fr0307a.art
+  skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
-- cipher: 2022-blake3-aes-256-gcm
-  name: 🇩🇪DE_1|3.9MB/s
-  password: uccBIDYJYvr/su4JYXr22EKxlX3wJ7yJLiF8aLmjwSA=:L8XBMpQxwU7H1JoNtJRgQbyuJAD0Tv5l+JanQ7DrlSE=
-  port: 8080
-  server: goodpanelfast.subpannelfast.site
-  type: ss
-  udp: true
+  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+  xudp: true
 - alterId: '1'
   cipher: auto
-  name: 🇯🇵JP_1|5.0MB/s
+  name: 🇯🇵JP_2|5.2MB/s
   network: tcp
-  port: 28787
-  server: qdiysly-g05.jp06-jz-vm0.entry.fr0528.art
-  servername: qdiysly-g05.jp06-jz-vm0.entry.fr0528.art
+  port: 21584
+  server: hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art
+  servername: hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
-  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  xudp: true
+- alterId: '1'
+  cipher: auto
+  name: 🇯🇵JP_3|4.9MB/s
+  network: tcp
+  port: 28786
+  server: ou44bxs-g04.jp06-jz-vm0.entry.fr0528.art
+  servername: ou44bxs-g04.jp06-jz-vm0.entry.fr0528.art
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK_1|3.9MB/s
+  name: 🇭🇰HK_1|4.1MB/s
   network: ws
   port: 16622
   server: m.cnmjin.net
@@ -1312,633 +1322,23 @@ proxies:
       Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
     path: /
   xudp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: 🇺🇸US_2|3.0MB/s
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- client-fingerprint: chrome
-  name: 🇹🇼TW_3|2.5MB/s
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  tls: true
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 🇭🇰HK_2|3.3MB/s
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_3|1.2MB/s
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_4|1002KB/s
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_1|3.4MB/s
-  password: dongtaiwang.com
-  port: 24667
-  server: 62.210.124.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- client-fingerprint: chrome
-  name: 🇹🇼TW_2|4.6MB/s
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 🇨🇿CZ_1|2.4MB/s
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇧🇪BE_1|3.0MB/s
-  port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱NL_1|2.6MB/s
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱NL_2|3.3MB/s
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_5|2.9MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_6|3.4MB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
-- name: 🇺🇸US_7|2.8MB/s
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_1|2.0MB/s
-  port: 928
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.23
-  type: wireguard
-  udp: true
-- name: 🇺🇸US_8|3.0MB/s
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 🇺🇸US_9|2.2MB/s
-  network: xhttp
-  port: 443
-  server: sssssss.22299999.xyz
-  servername: sssssss.22299999.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: da988d4c-540f-4719-896e-a878812bad69
-  xhttp-opts:
-    host: sssssss.22299999.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 🇺🇸US_10|1.9MB/s
-  network: xhttp
-  port: 443
-  server: ssssss.444411111.xyz
-  servername: ssssss.444411111.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: ssssss.444411111.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 🇺🇸US_11|1.2MB/s
-  network: xhttp
-  port: 443
-  server: q.99944444.xyz
-  servername: q.99944444.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  xhttp-opts:
-    host: q.99944444.xyz
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: 🇩🇪DE_3|3.4MB/s
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇮🇪IE_1|3.4MB/s
-  port: 443
-  server: 34.249.214.108
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇮🇪IE_2|2.5MB/s
-  port: 443
-  server: 18.200.158.139
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱NL_3|2.0MB/s
+- name: 🇩🇪DE_2|1.2MB/s
   password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇳🇱NL_4|3.4MB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇳🇱NL_5|3.3MB/s
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇷🇴RO_1|1011KB/s
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 🇷🇴RO_2|3.5MB/s
-  password: 'null'
-  port: 9002
-  server: 193.176.84.31
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
-- name: 🇷🇴RO_3|1.0MB/s
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 🇷🇴RO_4|1.2MB/s
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 🇯🇵JP_2|3.5MB/s
-  port: 443
-  server: fan.571589.xyz
-  skip-cert-verify: true
-  sni: fan.571589.xyz
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_12|2.9MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇲🇽MX_1|2.7MB/s
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
-- name: 🇮🇩ID_1|2.0MB/s
-  password: APJ7RmY9
-  port: 62000
-  server: 202.155.99.32
-  skip-cert-verify: true
-  type: socks5
-  username: gebHTLF6
-- name: 🇮🇹IT_8|2.4MB/s
-  password: JdFlrZhqHP
+- name: 🇰🇷KR_1|1.6MB/s
   port: 1080
-  server: 69.16.157.244
+  server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
-  username: ufCobhydz4Wd
-- name: 🇹🇭TH_1|2.0MB/s
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
+- name: 🇭🇰HK_2|2.1MB/s
+  password: admin
+  port: 8899
+  server: 47.242.19.215
   skip-cert-verify: true
   type: socks5
-  username: route164JIa2CBPxfy
-- name: 🇯🇵JP_3|2.4MB/s
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  skip-cert-verify: true
-  type: socks5
-  username: paZFN3JA
-- name: 🇯🇵JP_4|3.5MB/s
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  skip-cert-verify: true
-  type: socks5
-  username: tB4vN7qP
-- ip: 172.16.0.2/32
-  mtu: 1280
-  name: 🇨🇳CN_2|1.9MB/s
-  port: 500
-  presharedkey: ''
-  private-key: cMxekgAnVSNb+rgOySV+74ogaJhqpJtShZaECZCY6k4=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 236
-  - 210
-  - 245
-  server: 162.159.192.1
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_3|2.1MB/s
-  port: 908
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.58
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_4|1.5MB/s
-  port: 955
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.100
-  type: wireguard
-  udp: true
-- name: 🇺🇸US_15|1.5MB/s
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  port: 443
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  tls: true
-  type: http
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
-- ip: 172.16.0.2/32
-  mtu: 1380
-  name: 🇨🇳CN_5|1.0MB/s
-  port: 3581
-  presharedkey: ''
-  private-key: 2FaqTm+aXdVK00dvbeuMW/t741BWYu9lNOOVtMI4R3Y=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 80
-  - 103
-  - 64
-  server: 162.159.192.11
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 🇨🇳CN_6|1.3MB/s
-  persistent-keepalive: '5'
-  port: 500
-  private-key: mHj04J164X9hgzAVq4BlB0hc/SK3QPbgl7JF+/anXU0=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 99
-  - 166
-  - 252
-  server: 162.159.192.6
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  mtu: 1280
-  name: 🇨🇳CN_7|1.9MB/s
-  port: 500
-  presharedkey: ''
-  private-key: 2D+QMolgGWVRVGdJJvsQ4VBDCcZTym0c1sFN00PeMUs=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 213
-  - 74
-  - 19
-  server: 162.159.192.3
-  type: wireguard
-  udp: true
-- name: 🇷🇴RO_5|1.5MB/s
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 🇪🇪EE_3|1.4MB/s
-  password: 1@Mojivpn
-  port: 1080
-  server: ee-tal.pvdata.host
-  skip-cert-verify: true
-  type: socks5
-  username: lBu3S0KCwtgLC9HiWqNFr6uv
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇳🇱NL_6|3.0MB/s
-  network: tcp
-  port: 8443
-  server: 196.240.125.254
-  servername: api-v1-6b0d1235.vmagnum.win
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇳🇱NL_7|2.9MB/s
-  network: tcp
-  port: 8443
-  server: 196.240.125.14
-  servername: api-v1-6b0d4a53.vmagnum.win
-  tls: true
-  type: vless
-  udp: true
-  uuid: d681bcb3-19d0-42f1-abd2-e5fbbffe5839
-  xudp: true
-- name: ❓Other_1|1.6MB/s
-  password: None
-  port: 9090
-  server: 104.248.151.93
-  skip-cert-verify: true
-  type: http
-- client-fingerprint: edge
-  encryption: none
-  name: 🇳🇱NL_9|3.0MB/s
-  network: xhttp
-  port: 443
-  server: 107.189.16.132
-  servername: ee10.vpspanel.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 86baf393-1d50-44f2-ad6e-0bf0089fd334
-  xhttp-opts:
-    host: ee10.vpsphone.site
-    mode: auto
-    path: /y64dg77dnk7xzr5k
-  xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇹🇭TH_2|1.9MB/s
-  password: 7y5p39w3q87ndmj8
-  port: 1081
-  server: th-xi.giize.com
-  type: ss
-  udp: true
-- name: 🇸🇬SG_1|2.1MB/s
-  port: 9090
-  server: 128.199.121.61
-  skip-cert-verify: true
-  type: http
-- down: ''
-  fingerprint: ''
-  name: 🇩🇪DE_4|3.4MB/s
-  obfs: ''
-  obfs-password: ''
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  port: 443
-  server: 45.88.12.202
-  skip-cert-verify: false
-  sni: n55.neproxy.net
-  type: hysteria2
-  up: ''
-- name: 🇸🇬SG_2|2.0MB/s
-  port: 9090
-  server: 68.183.226.190
-  skip-cert-verify: true
-  type: http
-- name: 🇸🇬SG_3|1.9MB/s
-  password: None
-  port: 9090
-  server: 167.99.74.174
-  skip-cert-verify: true
-  type: http
-- name: 🇵🇱PL_1|2.2MB/s
-  password: 'null'
-  port: 443
-  server: 151.115.54.133
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇫🇷FR_3|1.8MB/s
-  password: 'null'
-  port: 8081
-  server: 31.32.19.111
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇮🇪IE_3|3.8MB/s
-  password: 'null'
-  port: 443
-  server: 34.249.214.108
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇩🇪DE_5|1.3MB/s
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_17|3.2MB/s
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇯🇵JP_5|2.5MB/s
-  port: 343
-  server: 133.18.200.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇳🇱NL_13|3.7MB/s
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇷🇴RO_6|1.0MB/s
-  port: 9002
-  server: 193.176.84.21
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 🇷🇴RO_7|1.3MB/s
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 🇺🇸US_18|3.0MB/s
-  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-  port: 443
-  server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
-  sni: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
-  tls: true
-  type: http
-  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-- name: 🇭🇰HK_5|1.8MB/s
-  password: <password>
-  port: 8443
-  server: 61711f60-tdups0-tf8z9r-1pr35.hkt.cdnhuawei.com
-  tls: true
-  type: http
-  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-- name: 🇳🇱NL_14|4.1MB/s
-  password: None
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_19|2.3MB/s
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
+  username: admin
