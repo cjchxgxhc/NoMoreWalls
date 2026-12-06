@@ -188,7 +188,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 028  | ⬇️ 73KB/s #1'
+  name: 🇮🇹IT_2|1.8MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
@@ -209,7 +209,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 036  | ⬇️ 3MB/s #1'
+  name: 🇮🇹IT_1|3.5MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
@@ -252,13 +252,13 @@ proxies:
       Host: lcv8v9l7OyamxxfZ.v.3dns.vip
     path: /ws-vmess
 - cipher: aes-256-gcm
-  name: '🇮🇹 054  | ⬇️ 3MB/s #1'
+  name: 🇮🇹IT_4|2.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   skip-cert-verify: false
   type: ss
-  udp: false
+  udp: true
 - alterId: 0
   cipher: auto
   name: '🇭🇰 057  | ⬇️ 2KB/s #1'
@@ -289,7 +289,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 067  | ⬇️ 2MB/s #1'
+  name: 🇮🇹IT_3|2.8MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
@@ -407,17 +407,58 @@ proxies:
       Host: EX1oGt73NzPQKAc2.v.3dns.vip
     path: /ws-vmess
 - client-fingerprint: chrome
-  name: 🇺🇸US_1|3.0MB/s
-  network: ws
-  password: 73bcd72f-9545-4cb8-8daf-7d004501880d
-  port: 1891
-  server: 216.195.213.239
+  name: 🇩🇪DE_13|1.5MB/s
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
   skip-cert-verify: false
-  sni: xuanyuan507.pages.dev
+  sni: hk.catxstar.com
+  tls: true
+  type: trojan
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱NL_11|3.2MB/s
+  password: 6daLqV3AjUb3
+  port: 443
+  server: 108.181.124.226
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 🇫🇷FR_6|2.7MB/s
+  password: 5GLNLmNZFM
+  port: 8443
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 🇺🇸US_7|1.6MB/s
+  password: 5GLNLmNZFM
+  port: 2097
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇹🇼TW_3|1.8MB/s
+  network: ws
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zhilegelian2.bpca2026.top
+  skip-cert-verify: false
+  sni: zhilegelian2.bpca2026.top
   type: trojan
   udp: true
   ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /proxyip=ProxyIP.HK.CMLiussss.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.139 Safari/537.36
+    path: /images
