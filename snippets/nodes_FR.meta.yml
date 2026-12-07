@@ -1,48 +1,9 @@
 proxies:
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇫🇷FR_2|1.6MB/s
-  network: tcp
-  password: 5GLNLmNZFM
-  port: 8443
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
+- name: 🇫🇷FR_1|1.4MB/s
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇫🇷FR_4|1.6MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- name: 🇫🇷FR_5|1.4MB/s
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇫🇷FR_6|4.0MB/s
-  password: 'null'
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇫🇷FR_7|3.1MB/s
-  password: 'null'
-  port: 8090
-  server: 80.124.109.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
