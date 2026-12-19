@@ -77,14 +77,23 @@ proxies:
     x-padding-method: tokenish
     x-padding-obfs-mode: true
     x-padding-placement: query
-- name: 🇩🇪DE_1|1.1MB/s
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_1|1.8MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.190
+  type: ss
   udp: true
-- name: 🇩🇪DE_2|1.5MB/s
+- client-fingerprint: chrome
+  name: 🇩🇪DE_2|2.1MB/s
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_3|1001KB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
