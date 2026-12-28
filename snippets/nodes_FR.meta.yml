@@ -1,24 +1,33 @@
 proxies:
+- down: ''
+  fingerprint: ''
+  name: 🇫🇷FR_1|3.9MB/s
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-fr-001.fastervpn.world
+  type: hysteria2
+  up: ''
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇫🇷FR_1|1.2MB/s
-  port: 33221
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇫🇷FR_2|1.5MB/s
+  port: 24667
   protocol: udp
   server: 62.210.70.191
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
-  up: 11 Mbps
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: 🇫🇷FR_2|1.2MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: 20
+  udp: true
+  up: 11
+- name: 🇫🇷FR_3|1.8MB/s
+  password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
+  port: 8443
+  server: 135.126.18.11
+  sni: fr.static-s3.org
+  type: hysteria2
+  x-toolall-mihomo: true
