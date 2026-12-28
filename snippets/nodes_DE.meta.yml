@@ -79,7 +79,7 @@ proxies:
     x-padding-placement: query
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_1|2.1MB/s
+  name: 🇩🇪DE_1|2.5MB/s
   port: 1270
   server: 64.204.147.251
   servername: xmfhlpy.com
@@ -90,7 +90,18 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_2|2.7MB/s
+  name: 🇩🇪DE_2|1.6MB/s
+  port: 1270
+  server: 151.242.31.170
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_3|1.5MB/s
   port: 1270
   server: 64.204.147.53
   servername: xmfhlpy.com
@@ -100,29 +111,15 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇩🇪DE_4|2.2MB/s
+  name: 🇩🇪DE_4|3.7MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.216
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_5|1.8MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_6|3.2MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.125.9
+  server: 82.153.62.181
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_7|2.4MB/s
+  name: 🇩🇪DE_5|2.0MB/s
   port: 1270
   server: 136.176.125.8
   servername: xmfhlpy.com
@@ -131,9 +128,16 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_6|4.2MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.38.91.212
+  type: ss
+  udp: true
 - alterId: '0'
   cipher: auto
-  name: 🇩🇪DE_8|2.6MB/s
+  name: 🇩🇪DE_8|2.3MB/s
   network: tcp
   port: 1270
   server: 64.204.147.161
@@ -144,29 +148,24 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_9|1.1MB/s
-  network: tcp
-  port: 1270
-  server: 82.153.62.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 🇩🇪DE_10|3.1MB/s
+- name: 🇩🇪DE_9|2.3MB/s
   port: 443
-  server: 172.64.69.89
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_10|1.5MB/s
+  password: None
+  port: 9002
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_17|1.8MB/s
+  name: 🇩🇪DE_11|2.5MB/s
   port: 1270
   server: 64.204.147.89
   servername: 64.204.147.89
@@ -175,45 +174,25 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_16|2.5MB/s
-  port: 1270
-  server: 64.204.147.161
-  servername: 64.204.147.161
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪DE_13|1.7MB/s
-  password: None
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_13|3.6MB/s
+  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
   port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
+  server: 52.31.255.135
+  type: ss
   udp: true
-  x-toolall-mihomo: true
-- name: 🇩🇪DE_14|3.9MB/s
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_15|3.5MB/s
+  network: xhttp
+  port: 2053
+  server: 201.8.87.57
+  servername: media.flagmanvpn.com
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 🇩🇪DE_15|2.8MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_18|3.2MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
+  uuid: 4afb90bf-2c5a-4268-8860-84b4b071655d
+  xhttp-opts:
+    host: media.flagmanvpn.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true

@@ -68,9 +68,23 @@ proxies:
     headers:
       Host: hhlfy.twiladaphne.ndjp.net
     path: /fp
-- name: 🇸🇬SG_1|1.9MB/s
+- name: 🇸🇬SG_1|2.1MB/s
   port: 443
-  server: 154.26.138.216
+  server: 154.26.139.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_2|2.3MB/s
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_3|1.0MB/s
+  port: 443
+  server: 154.26.138.229
   skip-cert-verify: true
   tls: true
   type: http
