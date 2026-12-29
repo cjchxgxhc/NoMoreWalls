@@ -6,29 +6,35 @@ proxies:
   server: 154.36.158.197
   type: ss
   udp: true
-- name: 🇯🇵JP_1|4.8MB/s
+- name: 🇯🇵JP_1|4.9MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇯🇵JP_2|1.4MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇯🇵JP_4|1.4MB/s
-  port: 443
-  server: fan.571589.xyz
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_2|2.1MB/s
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
   skip-cert-verify: true
-  sni: fan.571589.xyz
+  tfo: false
   tls: true
-  type: http
-- name: 🇯🇵JP_5|1.2MB/s
-  port: 443
-  server: 14.137.237.91
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_3|3.1MB/s
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
   skip-cert-verify: true
+  tfo: false
   tls: true
-  type: http
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
