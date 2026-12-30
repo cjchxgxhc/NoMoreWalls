@@ -77,54 +77,17 @@ proxies:
     x-padding-method: tokenish
     x-padding-obfs-mode: true
     x-padding-placement: query
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: 🇩🇪DE_1|1.6MB/s
-  network: xhttp
+- name: 🇩🇪DE_1|1.4MB/s
   port: 443
-  server: img.lumenassets.top
-  servername: img.lumenassets.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    host: img.lumenassets.top
-    mode: auto
-    path: /assets/e23e6cf04eeeefcc
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_2|2.2MB/s
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.48
-  type: ss
-  udp: true
-- name: 🇩🇪DE_3|1.0MB/s
-  password: None
-  port: 443
-  server: 149.36.50.1
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: 🇩🇪DE_4|1.8MB/s
-  network: xhttp
+- name: 🇩🇪DE_2|1.0MB/s
   port: 443
-  server: media.lumenassets.top
-  servername: media.lumenassets.top
+  server: 172.64.68.89
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    mode: auto
-    path: /assets/2d7fabfa0608cc00
-  xudp: true
